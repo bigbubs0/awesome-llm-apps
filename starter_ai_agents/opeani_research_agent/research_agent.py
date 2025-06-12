@@ -5,7 +5,7 @@ import streamlit as st
 from datetime import datetime
 from dotenv import load_dotenv
 
-from openai_agents import (
+from openai import (
     Agent, 
     Runner, 
     WebSearchTool, 
